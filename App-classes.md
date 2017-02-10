@@ -26,3 +26,9 @@ A subclass of the standard Android _Activity_ class providing SCFFLD specific fu
 
 # SCFFLDApplication
 A subclass of the standard Android _Application_ class, used to load and start SCFFLD based apps.
+
+# ViewController
+SCFFLD provides a light-weight alternative to Fragments for describing UI view components. See the [view controller](View-controller) page.
+
+# LayoutManager
+A class for loading Android layouts and populating them with SCFFLD views.
