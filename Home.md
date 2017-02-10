@@ -5,7 +5,7 @@ The source code is organized into a number of packages, described below:
 
 These code groups are:
 
-* [com.innerfunction.scffld](Scffld-classes): The core SCFFLD classes and interfaces.
+* [com.innerfunction.scffld](Core-SCFFLD-classes): The core SCFFLD classes and interfaces.
 * [com.innerfunction.scffld.app](App-classes): App container specific classes.
 * [com.innerfunction.scffld.ui](UI-classes): Core UI components.
 * [com.innerfunction.uri](URI-classes): Internal URI system code.
