@@ -16,6 +16,7 @@ The following pages give details of different aspects of the code operation:
 
 * [Object instantiation and configuration](Object-instantiation-and-configuration)
 * [URI schemes](URI-schemes)
+* [View controllers](View-controllers)
 
 # Distribution
 The SDK is available via jCenter [TODO: Details] or can be downloaded as a jar file from [TODO].
