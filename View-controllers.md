@@ -24,7 +24,7 @@ View controllers can be configured to load and display a named layout, using its
 A layout may contain placeholder views which are replaced at runtime with view components instantiated by the SCFFLD container. This works as follows:
 
 * Placeholder views are defined in the layout with a unique _id_ attribute. (The placeholder can be any type of view, but normally an empty _View_ element is all that is required).
-* The view controller used to load the layout is configured with the replacement views using its _viewComponents_ property. This is a map of view component IDs or names onto component configurations; the SCFFLD container will instantiate and configure the components before injecting the component map into the view controller.
+* The view controller used to load the layout is configured with the replacement views using its _layoutComponents_ property. This is a map of view component IDs or names onto component configurations; the SCFFLD container will instantiate and configure the components before injecting the component map into the view controller.
 * After the view controller loads its layout, it iterates over the map of view components and checks if the layout contains a view element with a matching ID; if a match is found then it replaces the view in the element with the matching view component.
 
 # Message routing
