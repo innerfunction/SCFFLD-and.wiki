@@ -18,5 +18,5 @@ The following pages give details of different aspects of the code operation:
 * [URI schemes](URI-schemes)
 * [View controllers](View-controllers)
 
-# Distribution
-The SDK is available via jCenter [TODO: Details] or can be downloaded as a jar file from [TODO].
+# Installation
+The SDK can be installed in a number of ways, see the [installation page](Installation) for details.
