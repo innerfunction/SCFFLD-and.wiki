@@ -1,4 +1,4 @@
-SCFFLD provides the _com.innerfunction.scffld.app.ViewController_ class as a lightweight alternative to the Android Fragments.
+SCFFLD provides the _com.innerfunction.scffld.app.ViewController_ class as a lightweight alternative to Android Fragments.
 
 Like a Fragment, a _ViewController_ allows a modular portion of a UI's appearance and behaviour to be described within a single class. A screen within the UI can be described using a single view controller instance, or as multiple separate view controllers compounded into a single root view controller instance.
 
