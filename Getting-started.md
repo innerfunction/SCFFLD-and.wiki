@@ -7,7 +7,7 @@ Open Android Studio; select _File > New > New Project_, enter an app name and se
 Follow the instructions on the [installation page](Installation) to include SCFFLD in the new project.
 
 ## 3. Create a root view configuration
-Find the directory _app/src/main_ in Studio's _Project Files_ finder tab. Right click on it and select _New > Directory_ and name it _assets_. Repeat the process to create a folder named _SCFFLD_ within the _assets_ folder, and then a folder named _patterns_ within the _SCFFLD_ folder. At the end, you should have a directory path _app/src/main/assets/SCFFLD/patterns_.
+First you need to add an _assets_ folder to the project. In the _Android_ view of the project finder, right click on the _app_ entry and select _New > Folder > Assets Folder_, and then click _Finish_ in the dialog that opens. Next, right click on the _assets_ folder and select _New > Directory_. Enter _SCFFLD_ as the name of the new directory and click _OK_ to create. Right click on the _SCFFLD_ folder and repeat the process to create a new folder named _patterns_. At the end, you should have the directory structure _SCFFLD/patterns_ under the app's _assets_ folder.
 
 Create a new file within the _patterns_ folder and name it _RootView.json_. Copy the following JSON into the file:
 ```json
