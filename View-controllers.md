@@ -31,4 +31,6 @@ A layout may contain placeholder views which are replaced at runtime with view c
 A view controller will automatically route messages to named child components contained by it.
 
 # Activities
-The UI pattern by SCFFLD is to put all UI specific code within sub-classes of _ViewController_ and then to use the standard _ViewControllerActivity_ to display the UI. It is possible to use custom activity classes, but then some SCFFLD functionality may be lost.
+The standard UI pattern used by SCFFLD is to put all UI specific code within sub-classes of _ViewController_ and then to use the standard _ViewControllerActivity_ to display those views.
+
+It is possible to use SCFFLD with custom activity classes, but some SCFFLD functionality may be lost.
