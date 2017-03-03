@@ -7,7 +7,7 @@ Open Android Studio; select _File > New > New Project_, enter an app name and se
 Follow the instructions on the [installation page](Installation) to include SCFFLD in the new project.
 
 ## 3. Create a root view configuration
-First you need to add an _assets_ folder to the project. In the _Android_ view of the project finder, right click on the _app_ entry and select _New > Folder > Assets Folder_, and then click _Finish_ in the dialog that opens. Next, right click on the _assets_ folder and select _New > Directory_. Enter _SCFFLD_ as the name of the new directory and click _OK_ to create. Right click on the _SCFFLD_ folder and repeat the process to create a new folder named _patterns_. At the end, you should have the directory structure _SCFFLD/patterns_ under the app's _assets_ folder.
+First you need to add an _assets_ folder to the project. In the _Android_ view of the project finder, right click on the _app_ entry and select _New > Folder > Assets Folder_, and then click _Finish_ in the dialog that opens. Next, right click on the _assets_ folder and select _New > Directory_. Enter _SCFFLD_ as the name of the new directory and click _OK_ to create. Right click on the _SCFFLD_ folder and repeat the process to create a new folder named _patterns_. At the end, you should have the directory structure _assets/SCFFLD/patterns_.
 
 Create a new file within the _patterns_ folder and name it _RootView.json_. Copy the following JSON into the file:
 ```json
@@ -22,7 +22,8 @@ Open the app's _AndroidManifest.xml_ file and make replace its `<application>` e
 ```xml
     <application
         android:name="com.innerfunction.scffld.app.SCFFLDApplication"
-        android:label="@string/app_name" >
+        android:label="@string/app_name"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar" >
         
         <activity
             android:name="com.innerfunction.scffld.app.ViewControllerActivity"
